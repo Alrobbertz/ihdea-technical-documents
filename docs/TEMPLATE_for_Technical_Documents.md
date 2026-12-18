@@ -1,12 +1,12 @@
-**IHDEA STANDARD DOCUMENT Template for Standards Documents**
+**IHDEA Template for Technical Documents**: *([https\://doi.org/10.5281/zenodo.25388433](https://doi.org/10.5281/zenodo.25388433))* 
 
 *Companion template referenced in §2.3 and Appendix A.1 of the IHDEA Standards Process ([https\://doi.org/10.5281/zenodo.23542955](https://doi.org/10.5281/zenodo.23542955))*
 
 # **How to use this template**
 
-This template (source on Google Docs: [IHDEA\_Template\_for\_Standards\_Documents](https://docs.google.com/document/d/1oBkRdsyMQX-e0jeeMCDqh3ToXiygVyDM8PsM0CMCl-4/edit?usp=sharing))  is the editable authoring template required by the IHDEA Standards Process. Copy everything from the “TEMPLATE STARTS HERE” page onward into a new document, delete this cover page and all instructional notes (shown in grey italics), and fill in each bracketed field. Retain this editable file alongside the published PDF per §2.3.1 so future editors can revise the document.
+This template (source on Google Docs: [IHDEA\_Template\_for\_Standards\_Documents](https://docs.google.com/document/d/1oBkRdsyMQX-e0jeeMCDqh3ToXiygVyDM8PsM0CMCl-4/edit?usp=sharing))  is the editable authoring template required by the IHDEA Standards Process. Copy everything from the “TEMPLATE STARTS HERE” page onward into a new document, delete this cover page and all instructional notes (shown in italics), and fill in each bracketed field. Retain this editable file alongside the published PDF per §2.3.1 so future editors can revise the document.
 
-**Applies to all three document levels.** This is a single, generic template for Notes, Recommendations, and Standards. Sections and fields marked with the orange “RECOMMENDATION / STANDARD ONLY” banner are required only for those two levels and should be deleted entirely from a Note (per Table 1 and §3.1, a Note requires no implementers, no WG approval, and no vote).
+**Applies to all three document levels.** This is a single, generic template for Notes, Recommendations, and Standards. Sections and fields marked with the “RECOMMENDATION / STANDARD ONLY” banner are required only for those two levels and should be deleted entirely from a Note (per Table 1 and §3.1, a Note requires no implementers, no WG approval, and no vote).
 
 **File naming (§2.2):** name the published files TYPE-ConciseName-I.J-YYYYMMDD, e.g. REC-ExampleSpec-1.0-20260301.pdf, where TYPE is NOTE, REC, or STD.
 
